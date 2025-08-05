@@ -1,0 +1,18 @@
+[project]
+name = "agent-orchestrator-lightweight-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "agno[postgres]>=1.7.6",
+    "fastapi>=0.116.1",
+    "greenlet>=3.2.3",
+    "openai>=1.97.1",
+    "psycopg2>=2.9.10",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.10.1",
+    "sqlalchemy>=2.0.41",
+    "uvicorn>=0.35.0",
+    "yfinance>=0.2.65",
+]
